@@ -5,7 +5,7 @@
   "repository": "https://github.com/luis-mfc/terraform-documentation-quick-links",
   "version": "0.0.7",
   "engines": {
-    "vscode": "^1.93.0"
+    "vscode": "^1.146.0"
   },
   "categories": [
     "Programming Languages"
@@ -61,17 +61,18 @@
     "pretest": "npm run compile && npm run lint",
     "lint": "eslint src --fix",
     "test": "vscode-test",
-    "package": "npx @vscode/vsce package"
+    "package": "npx @vscode/vsce package -o extension.vsix"
   },
   "devDependencies": {
-    "@types/vscode": "^1.93.0",
     "@types/mocha": "^10.0.10",
     "@types/node": "20.x",
-    "@typescript-eslint/eslint-plugin": "^8.22.0",
-    "@typescript-eslint/parser": "^8.22.0",
-    "eslint": "^9.19.0",
-    "typescript": "^5.7.3",
-    "@vscode/test-cli": "^0.0.11",
-    "@vscode/test-electron": "^2.4.1"
+    "@types/vscode": "^1.146.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^2.5.2",
+    "@vscode/vsce": "^4.1.1",
+    "eslint": "^9.39.5",
+    "typescript": "^5.9.3"
   }
 }
